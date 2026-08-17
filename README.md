@@ -1,32 +1,60 @@
-# Finitri Landing Page — V4 Accessibility Polish
+# Finitri
 
-Spec SaaS landing page built with Next.js, React, TypeScript, and Tailwind CSS.
+> **Portfolio Concept Project**
+> Finitri is a fictional SaaS product concept created solely as a portfolio project. It is not a real commercial application, active company, or publicly available productivity service.
 
-## What changed in V4
+Finitri was created to demonstrate how audience research, behavioral psychology, copywriting, UX strategy, product thinking, and front-end development can come together in one cohesive digital experience.
 
-- Semantic site structure: header, main, footer
-- Skip-to-content link for keyboard users
-- Visible keyboard focus states on navigation and CTAs
-- Sticky-nav anchor offset (`scroll-mt`)
-- Modal focus trap and Escape-to-close behavior
-- Focus is restored to the modal trigger after closing
-- Submitted modal state receives focus so the change is announced clearly
-- Dialog is labelled and described for assistive technology
-- Non-functional Focus Mode “Pause” control is no longer exposed as an interactive button
-- Coarse-pointer targets receive a 44px minimum touch height
-- Existing reduced-motion behavior retained
+## The Concept
 
-## Run locally
+Most productivity tools focus on helping people manage more.
 
-```bash
-npm install
-npm run dev
-```
+Finitri explores a different idea: helping people decide what deserves their limited attention today.
 
-Then visit `http://localhost:3000`.
+The fictional product is built around a simple system:
 
-## Production check
+* one **Core** priority
+* two supporting tasks
+* a **Later** space for everything else
+* more realistic planning informed by previous work
+* a focused single-task mode
 
-```bash
-npm run build
-```
+The concept was influenced by research and literature around planning bias, goal competition, implementation intentions, attention switching, and decision-making.
+
+The specific product mechanics — including the **one Core + two Supports** structure — are creative product-design decisions for this concept and are not presented as scientifically proven or optimal.
+
+## What This Project Demonstrates
+
+* Audience and behavioral research
+* Brand positioning
+* Psychology-informed messaging
+* Conversion-focused website copy
+* UX writing
+* Information architecture
+* Responsive UI design
+* Interactive React components
+* Accessibility considerations
+* Front-end development
+
+## Tech Stack
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+
+## Live Demo
+
+https://finitri-landing.vercel.app
+
+The live website is an interactive portfolio demonstration only. Its calls to action and planner interface are part of the concept experience and do not represent an active commercial product or service.
+
+## Performance
+
+The production build was tested with Google Lighthouse across mobile and desktop environments, including performance, accessibility, best-practices, and SEO audits.
+
+## Disclaimer
+
+**Finitri is a fictional/speculative concept created for portfolio and demonstration purposes.**
+
+It is not a registered business, commercial product, or operational SaaS service. The brand, product strategy, interface, copy, and functionality shown in this repository were developed as part of a creative portfolio case study.
